@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    openai:
+      api-key: ${DASHSCOPE_API_KEY}
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      chat:
+        options:
+          model: qwen-plus  # 或 qwen-turbo、qwen-max
+logging:
+  level:
+    org.springframework.web.client: DEBUG
+    org.springframework.ai: DEBUG
